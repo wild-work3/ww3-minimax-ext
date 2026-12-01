@@ -1,7 +1,6 @@
 {
   "schema": 1,
   "id": "minimax",
-  "kind": "channel",
   "model": "minimax/MiniMax-M3.1-Flash-Preview",
   "live_model": "minimax/MiniMax-M3.1-Flash-Preview",
   "auth": {
