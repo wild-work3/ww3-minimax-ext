@@ -5,7 +5,7 @@ import (
 	"strings"
 	"time"
 
-	"wild-work3/minimax-ext/internal/protocol/errkind"
+	"github.com/wild-work3/ww3-protocol/errkind"
 )
 
 // Config 是 channel_config 里与 minimax 相关的配置项。

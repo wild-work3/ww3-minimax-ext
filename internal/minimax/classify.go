@@ -11,7 +11,7 @@ import (
 	"net"
 	"strings"
 
-	"wild-work3/minimax-ext/internal/protocol/errkind"
+	"github.com/wild-work3/ww3-protocol/errkind"
 )
 
 // Classify 把上游非 200 响应分类成 errkind.Kind（协议 §8 的判别表，顺序即优先级）。

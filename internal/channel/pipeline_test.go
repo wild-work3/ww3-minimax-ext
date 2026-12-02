@@ -13,7 +13,7 @@ import (
 	"time"
 
 	"wild-work3/minimax-ext/internal/minimax"
-	"wild-work3/minimax-ext/internal/protocol/chat"
+	"github.com/wild-work3/ww3-protocol/chat"
 )
 
 // 离线端到端：本地 httptest 假上游，验证 chat.generate 全链路

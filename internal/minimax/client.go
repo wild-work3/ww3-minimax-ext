@@ -21,8 +21,8 @@ import (
 	"sync"
 	"time"
 
-	"wild-work3/minimax-ext/internal/protocol/errkind"
-	"wild-work3/minimax-ext/internal/protocol/meta"
+	"github.com/wild-work3/ww3-protocol/errkind"
+	"github.com/wild-work3/ww3-protocol/meta"
 )
 
 // Logf 是包级日志钩子（channel 包装配时注入；nil 时静默）。

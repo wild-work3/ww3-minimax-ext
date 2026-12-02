@@ -35,7 +35,7 @@ import (
 	"strings"
 	"time"
 
-	"wild-work3/minimax-ext/internal/protocol/chat"
+	"github.com/wild-work3/ww3-protocol/chat"
 )
 
 // Emitter 是统一事件的下发回调（与 plugin.Emit 同形，避免本包依赖 plugin 包）。
