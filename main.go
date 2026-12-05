@@ -292,18 +292,18 @@ func runModels(cfg map[string]any) {
 	fmt.Println(cli.RedactJSON(callOnce("models.list", map[string]any{"config": cfg})))
 }
 
-// runCheckin 触发一次签到（accounts.checkin 契约方法，多账号时逐个领取）。
+// runCheckin 触发一次签到（rewards.claim 契约方法，多账号时逐个领取）。
 func runCheckin(cfg map[string]any, uid string) {
 	params := map[string]any{"config": cfg}
 	if uid != "" {
 		params["uid"] = uid
 	}
-	fmt.Fprintln(os.Stderr, cli.RedactJSON(callOnce("accounts.checkin", params)))
+	fmt.Fprintln(os.Stderr, cli.RedactJSON(callOnce("rewards.claim", params)))
 }
 
 func runPing(cfg map[string]any) {
 	probes := []string{"config.schema", "auth.methods", "accounts.list", "credits.get",
-		"accounts.resource_detail", "accounts.refresh", "accounts.checkin", "stats.get"}
+		"accounts.resource_detail", "accounts.refresh", "rewards.claim", "stats.get"}
 	for _, m := range probes {
 		r, err := spawnInvoke(m, map[string]any{"config": cfg})
 		if err != nil {
